@@ -15,7 +15,6 @@ TARGET_NO_BOOTLOADER := true
 
 # Platform
 BOARD_VENDOR := xiaomi
-TARGET_BOARD_PLATFORM := sdm660
 OVERRIDE_QCOM_HARDWARE_VARIANT := bouquet
 
 # Architecture
@@ -103,7 +102,7 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix_legacy.xml \
     hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml \
-    vendor/lineage/config/device_framework_matrix.xml
+    vendor/yaap/config/device_framework_matrix.xml
 
 # Init
 TARGET_INIT_VENDOR_LIB := //$(COMMON_PATH):libinit_sdm660
@@ -145,7 +144,7 @@ TARGET_FS_CONFIG_GEN := $(COMMON_PATH)/config.fs
 
 
 # Reserve partition space
-include vendor/lineage/config/BoardConfigReservedSize.mk
+include vendor/yaap/config/BoardConfigReservedSize.mk
 
 # Power
 TARGET_USES_INTERACTION_BOOST := true
